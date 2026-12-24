@@ -1,12 +1,12 @@
 # koh1 单独断肢（Dismemberment）
 
 适用游戏：**Defilade v0.1.261（build 27568766）**  
-当前版本：**v5.6.5**
+当前版本：**v5.6.7**
 
 这是 koh1 的**单独断肢轻量版**：保留断肢/截肢/断肢效果与 F9 断肢面板，不包含医疗建筑、分诊后送、医疗兵 AI、担架/救护车联动和医疗建筑模型。
 
 ## 下载
-请在本仓库 Releases 中下载 `defilade-koh1-dismember-v5.6.5.zip`。
+请在本仓库 Releases 中下载 `defilade-koh1-dismember-v5.6.7.zip`。
 
 ## 安装
 1. 解压压缩包
